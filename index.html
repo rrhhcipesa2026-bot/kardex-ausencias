@@ -428,7 +428,7 @@
         async function cargarRegistros() {
             try {
                 const { data, error } = await supabase
-                    .from('ausencias')
+                    .from('ausentismo')
                     .select('*')
                     .order('created_at', { ascending: false });
                 
@@ -458,7 +458,7 @@
             
             try {
                 const { data, error } = await supabase
-                    .from('ausencias')
+                    .from('ausentismo')
                     .insert([{
                         empresa, nombre, dni, tipo,
                         fecha_inicio: fechaInicio,
